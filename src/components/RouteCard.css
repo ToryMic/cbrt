@@ -1,0 +1,131 @@
+.route-card {
+  position: relative;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.route-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.route-card.best-route {
+  border-color: var(--success-color);
+  background: linear-gradient(to bottom right, var(--surface-color), rgba(16, 185, 129, 0.05));
+}
+
+.best-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: var(--success-color);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 1rem;
+  border-bottom-left-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.route-header {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.receive-amount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.receive-amount .label {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.receive-amount .amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--success-color);
+}
+
+.receive-amount .currency {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.route-details {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.route-steps-container {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.path-label {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.route-steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.step-node {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--border-color);
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+}
+
+.step-node.last {
+  background: linear-gradient(135deg, var(--success-color), #059669);
+}
+
+.step-currency {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.step-anchor {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  max-width: 80px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.step-node.last .step-currency {
+  color: white;
+}
+
+.step-arrow {
+  color: var(--text-secondary);
+}
