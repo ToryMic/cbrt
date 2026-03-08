@@ -20,7 +20,7 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <h1>CBRT</h1>
+        <h1>Stellar Pathfinder</h1>
         <p>Find the best path for your cross-border transfers via Stellar.</p>
       </header>
       <main className="app-content">
